@@ -10,15 +10,15 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, ŞOS PIPERA, NR.43, CORP A, ET.2 |
 | Website | [https://ursus-breweries.ro](https://ursus-breweries.ro) |
 | Careers | [https://careersasahiinternational.jobs.hr.cloud.sap/ursus-breweries/search/?q=&locationsearch=&startrow=0](https://careersasahiinternational.jobs.hr.cloud.sap/ursus-breweries/search/?q=&locationsearch=&startrow=0) |
-| Last Scraped | 2026-12-03 |
+| Last Scraped | 2026-12-04 |
 
 ## Current Job Listings (2)
 
-_Generated: 2026-12-03T05:59:54.276Z_
+_Generated: 2026-12-04T06:41:32.962Z_
 
-### SENIOR BRAND MANAGER
+### TRADE INSIGHTS MANAGER
 
-- **URL:** [https://careersasahiinternational.jobs.hr.cloud.sap/ursus-breweries/job/Bucuresti-SENIOR-BRAND-MANAGER/1378348657/](https://careersasahiinternational.jobs.hr.cloud.sap/ursus-breweries/job/Bucuresti-SENIOR-BRAND-MANAGER/1378348657/)
+- **URL:** [https://careersasahiinternational.jobs.hr.cloud.sap/ursus-breweries/job/Bucuresti-TRADE-INSIGHTS-MANAGER/1379182557/](https://careersasahiinternational.jobs.hr.cloud.sap/ursus-breweries/job/Bucuresti-TRADE-INSIGHTS-MANAGER/1379182557/)
 - **Work Mode:** on-site
 - **Location:** Bucuresti
 - **Status:** scraped
