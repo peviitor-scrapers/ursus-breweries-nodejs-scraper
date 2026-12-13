@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, ŞOS PIPERA, NR.43, CORP A, ET.2 |
 | Website | [https://ursus-breweries.ro](https://ursus-breweries.ro) |
 | Careers | [https://careersasahiinternational.jobs.hr.cloud.sap/ursus-breweries/search/?q=&locationsearch=&startrow=0](https://careersasahiinternational.jobs.hr.cloud.sap/ursus-breweries/search/?q=&locationsearch=&startrow=0) |
-| Last Scraped | 2026-12-12 |
+| Last Scraped | 2026-12-13 |
 
 ## Current Job Listings (2)
 
-_Generated: 2026-12-12T21:24:11.317Z_
+_Generated: 2026-12-13T20:43:22.665Z_
 
 ### TRADE INSIGHTS MANAGER
 
