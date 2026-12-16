@@ -14,7 +14,7 @@
 
 ## Current Job Listings (2)
 
-_Generated: 2026-12-16T01:47:42.123Z_
+_Generated: 2026-12-16T16:33:36.085Z_
 
 ### TRADE INSIGHTS MANAGER
 
