@@ -7,14 +7,14 @@
 | CIF | 199095 |
 | Brand | Ursus Breweries |
 | Status | activ |
-| Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, ŞOS PIPERA, NR.43, CORP A, ET.2 |
+| Location | Bucuresti |
 | Website | [https://ursus-breweries.ro](https://ursus-breweries.ro) |
 | Careers | [https://careersasahiinternational.jobs.hr.cloud.sap/ursus-breweries/search/?q=&locationsearch=&startrow=0](https://careersasahiinternational.jobs.hr.cloud.sap/ursus-breweries/search/?q=&locationsearch=&startrow=0) |
-| Last Scraped | 2026-12-16 |
+| Last Scraped | 2026-12-17 |
 
 ## Current Job Listings (2)
 
-_Generated: 2026-12-16T16:33:36.085Z_
+_Generated: 2026-12-17T12:11:45.240Z_
 
 ### TRADE INSIGHTS MANAGER
 
