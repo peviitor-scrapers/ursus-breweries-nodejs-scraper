@@ -7,21 +7,14 @@
 | CIF | 199095 |
 | Brand | Ursus Breweries |
 | Status | activ |
-| Location | Bucuresti |
+| Location | MUNICIPIUL BUCUREŞTI, SECTOR 2, ŞOS PIPERA, NR.43, CORP A, ET.2 |
 | Website | [https://ursus-breweries.ro](https://ursus-breweries.ro) |
 | Careers | [https://careersasahiinternational.jobs.hr.cloud.sap/ursus-breweries/search/?q=&locationsearch=&startrow=0](https://careersasahiinternational.jobs.hr.cloud.sap/ursus-breweries/search/?q=&locationsearch=&startrow=0) |
-| Last Scraped | 2026-12-19 |
+| Last Scraped | 2026-12-20 |
 
-## Current Job Listings (2)
+## Current Job Listings (1)
 
-_Generated: 2026-12-19T11:19:18.709Z_
-
-### PLANNING & DISTRIBUTION FINANCE ANALYST
-
-- **URL:** [https://careersasahiinternational.jobs.hr.cloud.sap/ursus-breweries/job/Bucuresti-PLANNING-&-DISTRIBUTION-FINANCE-ANALYST/1377969957/](https://careersasahiinternational.jobs.hr.cloud.sap/ursus-breweries/job/Bucuresti-PLANNING-&-DISTRIBUTION-FINANCE-ANALYST/1377969957/)
-- **Work Mode:** on-site
-- **Location:** Bucuresti
-- **Status:** scraped
+_Generated: 2026-12-20T11:27:46.441Z_
 
 ### TRADE INSIGHTS MANAGER
 
